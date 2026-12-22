@@ -1,0 +1,8 @@
+# Credentials and runtime state never enter the repository.
+.env
+*.env
+*-state.json
+bot.log
+__pycache__/
+out/
+avatar.png
